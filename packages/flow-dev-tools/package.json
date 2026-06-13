@@ -5,7 +5,7 @@
   "version": "0.1.0",
   "dependencies": {
     "chalk": "^4.1.2",
-    "diff": "^3.5.0",
+    "diff": "^9.0.0",
     "flow-remove-types": "*",
     "glob": "^7.0.3",
     "hermes-parser": "0.21.0",
@@ -23,6 +23,6 @@
     "node": ">=12"
   },
   "devDependencies": {
-    "esbuild": "0.18.20"
+    "esbuild": "0.28.1"
   }
 }
